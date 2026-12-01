@@ -105,3 +105,77 @@ body.review{background:var(--r-paper);color:var(--r-ink);font-family:Arial,Helve
 .review .r-detail{padding:40px 0}.review .r-detail h2{font-size:36px}
 }
 @media(prefers-reduced-motion:reduce){.review html{scroll-behavior:auto}}
+
+/* Corporate identity correction — 1 Dec 2026.
+   Swap the mockup's harsh blue and the prior beige/gold styling for VAM's
+   requested high-contrast black and yellow identity. The yellow is
+   #FFC91C from the supplied PowerPoint; verify its exact production
+   specification against approved brand assets before launch. */
+body.review {
+  --r-paper:#ffffff;
+  --r-ink:#151515;
+  --r-dark:#111111;
+  --r-gold:#ffc91c;
+  --r-line:#d4d4d2;
+  --r-muted:#444444;
+  --r-soft:#f4f4f2;
+  background:#ffffff;
+  color:#161616;
+}
+.review .r-preview{background:#101010;color:#ffffff}
+.review .r-preview a{color:#ffc91c}
+.review .r-head{background:#ffffff;border-bottom:1px solid #d5d5d3}
+.review .r-nav a:hover{color:#3b3b3b}
+.review .r-nav .r-nav-active{border-color:#ffc91c}
+.review .r-nav .r-nav-cta{border:1px solid #181818;background:#ffc91c;color:#111111;font-weight:700}
+.review .r-nav .r-nav-cta:hover{background:#f4c21a;color:#111111}
+.review .r-eyebrow{color:#5b4b00}
+.review .r-hero{position:relative;isolation:isolate;color:#ffffff}
+.review .r-hero:before{
+  content:"";position:absolute;z-index:-1;inset:0;left:50%;
+  width:100vw;transform:translateX(-50%);background:#161616;
+}
+.review .r-hero .r-eyebrow{color:#ffc91c}
+.review .r-hero h1{color:#ffffff}
+.review .r-hero .r-intro{color:#e9e9e7}
+.review .r-hero .r-button{background:#ffc91c;border-color:#ffc91c;color:#111111}
+.review .r-hero .r-button:hover{background:#f3bf12}
+.review .r-media{background:#30302d}
+.review .r-media figcaption{background:rgba(17,17,17,.94);color:#fff;border-left:4px solid #ffc91c}
+.review .r-metric{background:#ffffff;border-color:#dededc}
+.review .r-metric .r-eyebrow{color:#675300}
+.review .r-metric-number{color:#121212}
+.review .r-metric-text{border-left:4px solid #ffc91c;padding-left:23px}
+.review .r-link{border-color:#212121}
+.review .r-link:hover{color:#665100;border-color:#ffc91c}
+.review .r-service-link:hover,.review .r-index-grid a:hover{background:#fff9e0;color:#111111}
+.review .r-service-num,.review .r-index-grid a span:last-child{color:#8a6d00}
+.review .r-section-soft{background:#151515;color:#ffffff}
+.review .r-section-soft .r-eyebrow{color:#ffc91c}
+.review .r-section-soft .r-team p:not(.r-eyebrow){color:#f0f0ec}
+.review .r-section-soft .r-link{color:#ffffff;border-color:#ffc91c}
+.review .r-cta{background:#ffc91c;color:#151515}
+.review .r-cta .r-eyebrow{color:#3c3100}
+.review .r-cta p{color:#222222}
+.review .r-cta .r-button{background:#111111;color:#ffffff;border-color:#111111}
+.review .r-cta .r-button:hover{background:#333333}
+.review .r-footer{background:#111111;color:#fafafa}
+.review .r-footer small{border-color:#555555;color:#d9d9d5}
+.review .r-footer a:hover{color:#ffc91c}
+.review .r-pagehero{position:relative;isolation:isolate;color:#ffffff}
+.review .r-pagehero:before{
+  content:"";position:absolute;z-index:-1;inset:0;left:50%;
+  width:100vw;transform:translateX(-50%);background:#151515;
+}
+.review .r-pagehero .r-eyebrow{color:#ffc91c}
+.review .r-pagehero h1{color:#ffffff}
+.review .r-pagehero .r-intro{color:#eaeae7}
+.review .r-index h2{color:#151515}
+.review .r-index-grid a:hover{background:#fff8d9}
+.review .r-detail .r-examples-label{color:#6b5700}
+.review .r-points li:before{color:#7c6200}
+.review .r-variant-note{color:#555555}
+@media(max-width:660px){
+ .review .r-metric-text{padding-left:14px}
+ .review .r-media figcaption{font-size:11px}
+}
